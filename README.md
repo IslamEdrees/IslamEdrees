@@ -44,19 +44,14 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=IslamEdrees&show_icons=true&count_private=true&include_all_commits=true&theme=react&bg_color=111827&title_color=00FFB3&icon_color=00FFB3&text_color=E5E7EB&hide_border=true&rank_icon=github"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=IslamEdrees&theme=react&background=111827&ring=00FFB3&fire=00FFB3&currStreakLabel=00FFB3&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=IslamEdrees&theme=react&background=111827&ring=00FFB3&fire=00FFB3&currStreakLabel=00FFB3&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IslamEdrees&theme=react-dark&bg_color=111827&color=00FFB3&line=00FFB3&point=3B82F6&area=true&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=IslamEdrees&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7"/>
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/output/snake-dark.svg" width="900"/>
 </p>
 
 ---
@@ -92,7 +87,32 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 
 ---
 
-## 🚀 Featured Projects
+## 🔒 Private Work (production, client-facing — code not public)
+
+> Most of my real work runs at clients and stays private. Short overview only:
+
+| | System | Highlights |
+|---|---|---|
+| 🛰️ | **CCS NOC Manager** | Central NOC for many contact-center servers · agent on each server · Telegram bot with buttons (AR/EN) · health, alerts, remote repair |
+| 🐳 | **CCS Lite — one-command installer** | Full contact-center stack (Asterisk/Issabel + CTI + portal) in Docker · idempotent rebuild + self-check · CI with visual tests |
+| 💬 | **Omnichannel Bridge** | WhatsApp / social channels routed into the call-center agent desktop |
+| 🎙️ | **Call Recording & Reporting** | Recording, hold tracking, call reports and dashboards for supervisors |
+| 🔑 | **License Server** | Self-hosted licensing for our products, zero running cost |
+| 🧩 | **Cluster PBX Manager + Portable DR** | Manage Asterisk clusters and bring up a DR node in minutes |
+| ☎️ | **IVR Automation & CRM/ERP connectors** | Automated IVR flows, Odoo connector, CRM pop-ups |
+| 💳 | **VoIP Prepaid Billing** | Prepaid balance, rating and call control |
+| 📱 | **Agent Android App** | Built-in WireGuard VPN + agent screen for remote agents |
+| 🤖 | **AI Engineering HQ** | Team of AI agents with shared memory, task board and release cycle that run my dev & ops work |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Clients-Production%2024%2F7-00FFB3?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Private%20Repos-35%2B-111827?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 Open-Source Projects
 
 | Project | What it does | Impact |
 |---|---|---|
