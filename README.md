@@ -97,12 +97,10 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 | 🐳 | **CCS Lite — one-command installer** | Full contact-center stack (Asterisk/Issabel + CTI + portal) in Docker · idempotent rebuild + self-check · CI with visual tests |
 | 💬 | **Omnichannel Bridge** | WhatsApp / social channels routed into the call-center agent desktop |
 | 🎙️ | **Call Recording & Reporting** | Recording, hold tracking, call reports and dashboards for supervisors |
-| 🔑 | **License Server** | Self-hosted licensing for our products, zero running cost |
 | 🧩 | **Cluster PBX Manager + Portable DR** | Manage Asterisk clusters and bring up a DR node in minutes |
 | ☎️ | **IVR Automation & CRM/ERP connectors** | Automated IVR flows, Odoo connector, CRM pop-ups |
 | 💳 | **VoIP Prepaid Billing** | Prepaid balance, rating and call control |
 | 📱 | **Agent Android App** | Built-in WireGuard VPN + agent screen for remote agents |
-| 🤖 | **AI Engineering HQ** | Team of AI agents with shared memory, task board and release cycle that run my dev & ops work |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Clients-Production%2024%2F7-00FFB3?style=for-the-badge"/>
