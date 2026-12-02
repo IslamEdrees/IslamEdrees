@@ -110,6 +110,24 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 <p align="center">
   <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/screens/noc-live.png" width="700"/>
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/screens/noc-telegram.png" width="420"/><br/>
+  <sub>Telegram bot — run the whole NOC from mobile with buttons (AR / EN)</sub>
+</p>
+
+<p align="center"><b>🎧 KODACT — Contact Center Suite</b> <i>(voice + chat, web agent desktop)</i></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/screens/kodact-agent.png" width="900"/><br/>
+  <sub>Agent desktop: WebRTC softphone, hot-keys, call history, queues, chats</sub>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/screens/kodact-live.png" width="900"/><br/>
+  <sub>Supervisor live view: queue KPIs, agent states, spy / log-in / sign-out agents</sub>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/screens/kodact-reports.png" width="900"/><br/>
+  <sub>Omnichannel reports: Telegram + website chat, answer %, first response, rating, Excel/CSV export</sub>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Clients-Production%2024%2F7-00FFB3?style=for-the-badge"/>
