@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFB3,100:111827&height=220&section=header&text=Islam%20Edrees&fontColor=FFFFFF&fontSize=52&desc=VoIP%20%26%20Contact-Center%20Systems%20Engineer&descAlignY=62&descSize=18&animation=fadeIn"/>
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/header.svg" width="900"/>
 </p>
 
 <p align="center">
