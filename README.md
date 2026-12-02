@@ -102,6 +102,15 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 | 💳 | **VoIP Prepaid Billing** | Prepaid balance, rating and call control |
 | 📱 | **Agent Android App** | Built-in WireGuard VPN + agent screen for remote agents |
 
+
+<p align="center"><b>🛰️ CCS NOC — Command Center</b> <i>(client names & IPs hidden)</i></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/screens/noc-servers.png" width="900"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/screens/noc-live.png" width="700"/>
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Clients-Production%2024%2F7-00FFB3?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Private%20Repos-35%2B-111827?style=for-the-badge&logo=github"/>
