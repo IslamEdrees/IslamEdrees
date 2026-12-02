@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&color=00FFB3&size=24&center=true&vCenter=true&width=900&lines=Asterisk+%7C+SIP+%7C+RTP+%7C+Call+Routing;Contact-Center+Platforms+(CTI%2C+IVR%2C+Recording);Monitoring+%26+Alerting+(Prometheus%2C+Grafana%2C+Telegram);Docker+%7C+Linux+%7C+Automation"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&color=00FFB3&size=24&center=true&vCenter=true&width=900&lines=Asterisk+%7C+SIP+%7C+RTP+%7C+Call+Routing;Contact-Center+Platforms+(CTI%2C+IVR%2C+Recording);Monitoring+%26+Alerting+(NOC%2C+Telegram);Docker+%7C+Linux+%7C+Automation"/>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,bash,python,nodejs,mysql,postgres,redis,nginx,git,github,githubactions,grafana,prometheus&perline=8"/>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,bash,python,nodejs,mysql,postgres,redis,nginx,git,github,githubactions&perline=8"/>
 </p>
 
 <p align="center">
@@ -64,16 +64,6 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 
 - **High availability** across 3 sites
 - **PRI load distribution** 25% / 25% / 50%
-
----
-
-## 📈 Live VoIP Monitoring — Grafana
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/IslamEdrees/IslamEdrees/main/grafana.png" width="900"/>
-</p>
-
-> Active calls per Asterisk node · call distribution across servers · real-time load — **Prometheus + Asterisk Exporter + Grafana**
 
 ---
 
@@ -141,7 +131,6 @@ believes:  "If it can't be rebuilt with one command, it isn't finished."
 
 | Project | What it does | Impact |
 |---|---|---|
-| [**Asterisk Monitoring**](https://github.com/IslamEdrees/Asterisk-Monitoring-with-Prometheus-Grafana) | Real-time SIP/RTP metrics with Prometheus + Grafana | ↓ troubleshooting time **70%** |
 | [**Switch Monitoring → Telegram**](https://github.com/IslamEdrees/SwitchMonitoring-telegram) | Instant failure alerts to Telegram | ↓ response time **45%** |
 | [**Trunk Monitoring**](https://github.com/IslamEdrees/Trunk-Monitoring-System) | Watches SIP/PRI trunks and reports drops | Faster trunk recovery |
 | [**Abandoned Calls Notification**](https://github.com/IslamEdrees/Abandoned-Calls-Notification-System-) | Alerts on abandoned queue calls for call-back | Fewer lost customers |
